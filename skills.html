@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Pooja Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        .skills-list {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .skills-list li {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 10px 20px;
+            border-radius: 5px;
+            color: var(--text-grey);
+            font-size: 0.9em;
+            transition: all 0.3s;
+        }
+
+        .skills-list li:hover {
+            border-color: var(--accent-gold);
+            color: var(--text-white);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo" style="font-weight:900; font-size:1.5em; letter-spacing:2px; color:#fff;">POOJA.</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html" style="color: var(--accent-gold);">Skills</a></li>
+            <li><a href="projects.html">Work</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- SKILLS -->
+    <div class="page-container">
+        <h1 class="page-title reveal">Capabilities.</h1>
+
+        <div class="grid-3 reveal">
+            <!-- LANGUAGES -->
+            <div class="card">
+                <h3>Known Languages</h3>
+                <p style="margin-bottom:20px;">The foundation of my technical expertise.</p>
+                <ul class="skills-list">
+                    <li>Python</li>
+                    <li>C Programming</li>
+                    <li>Java</li>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                </ul>
+            </div>
+
+            <!-- DESIGN -->
+            <div class="card">
+                <h3>Design</h3>
+                <p style="margin-bottom:20px;">Crafting pixel-perfect user experiences.</p>
+                <ul class="skills-list">
+                    <li>UI/UX Design</li>
+                    <li>Figma</li>
+                    <li>Wireframing</li>
+                    <li>Prototyping</li>
+                    <li>Color Theory</li>
+                </ul>
+            </div>
+
+            <!-- PROFESSIONAL -->
+            <div class="card">
+                <h3>Professional & Creative</h3>
+                <p style="margin-bottom:20px;">The mindset and creative tools I use.</p>
+                <ul class="skills-list">
+                    <li>Graphic Design</li>
+                    <li>Poster Design</li>
+                    <li>Problem Solving</li>
+                    <li>Team Collaboration</li>
+                    <li>Communication</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="reveal">
+        <p>&copy; 2024 Pooja. All rights reserved.</p>
+        <br>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Works</a>
+        <a href="contact.html">Contact</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
